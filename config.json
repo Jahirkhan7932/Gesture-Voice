@@ -1,0 +1,72 @@
+{
+  "gestures": {
+    "one_finger_up": { "action": "move_mouse" },
+    "two_fingers_up": { "action": "left_click" },
+    "three_fingers_up": { "action": "right_click" },
+    "fist": { "action": "scroll_down" },
+    "open_palm": { "action": "scroll_up" },
+    "tilt_right": { "action": "volume_up" },
+    "tilt_left": { "action": "volume_down" },
+    "pinch_index": { "action": "screenshot" },
+    "pinch_ring": { "action": "lock_screen" }
+  },
+  "voice_commands": {
+    "move_mouse": ["move mouse", "navigate"],
+    "left_click": ["click", "press", "select"],
+    "right_click": ["right click", "secondary click"],
+    "scroll_up": ["scroll up", "up"],
+    "scroll_down": ["scroll down", "down"],
+    "screenshot": ["screenshot", "take screenshot"],
+    "lock_screen": ["lock", "lock screen"],
+    "stop": ["stop", "exit", "quit"]
+  },
+  "camera": {
+    "resolution": [640, 480],
+    "fps": 30,
+    "warmup_seconds": 2
+  },
+  "voice": {
+    "wake_word": "computer",
+    "activation_timeout": 10.0,
+    "listen_timeout": 2.0,
+    "phrase_time_limit": 4,
+    "dynamic_energy_threshold": true,
+    "enabled": true
+  },
+  "cursor": {
+    "ema_alpha": 0.35,
+    "use_index_tip": true,
+    "screen_margin_px": 6
+  },
+  "scroll": {
+    "step": 80,
+    "repeat_interval_ms": 120
+  },
+  "cooldowns": {
+    "default_ms": 250,
+    "lock_screen_ms": 2000,
+    "screenshot_ms": 1500
+  },
+  "sounds": {
+    "enabled": true,
+    "activate": "sounds/activate.wav",
+    "confirm": "sounds/confirm.wav"
+  },
+  "os_actions": {
+    "windows": {
+      "screenshot": ["win", "prtscr"],
+      "lock": ["win", "l"]
+    },
+    "darwin": {
+      "screenshot": ["command", "shift", "3"],
+      "lock": ["control", "command", "q"]
+    },
+    "linux": {
+      "screenshot": ["prtscr"],
+      "lock": ["loginctl_lock"]
+    }
+  },
+  "display": {
+    "show_window": true
+  }
+}
